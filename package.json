@@ -1,0 +1,16 @@
+{
+  "name": "onpe-dashboard-scraper",
+  "version": "1.0.0",
+  "description": "Automatización del dashboard de resultados electorales ONPE - Simulación de interacción humana con Puppeteer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --trace-warnings index.js"
+  },
+  "keywords": ["onpe", "scraper", "puppeteer", "electoral", "peru"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}

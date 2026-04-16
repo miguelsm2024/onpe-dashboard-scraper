@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+presidenciales.html
+presidenciales_rows.txt
+presidenciales_text.txt
+dom_text.txt
+dom_dump.html
